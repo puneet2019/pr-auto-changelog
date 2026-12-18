@@ -4,7 +4,7 @@
   "description": "Automatically update changelog based on PR comments and conventional commits",
   "main": "index.js",
   "engines": {
-    "node": ">=20.0.0"
+    "node": ">=26.15.1"
   },
   "scripts": {
     "lint": "eslint .",

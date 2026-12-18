@@ -43,5 +43,5 @@ outputs:
   entry-state:
     description: 'Detected state: NONE, AUTO_UNTOUCHED, AUTO_EDITED, MANUAL, SKIPPED'
 runs:
-  using: 'node20'
+  using: 'node24'
   main: 'dist/index.js'
