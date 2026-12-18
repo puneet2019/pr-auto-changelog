@@ -18,6 +18,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - update README.md ([#24](https://github.com/puneet2019/pr-auto-changelog/pull/24))
 - **deps-dev**: bump jest from 29.7.0 to 30.0.5 ([#25](https://github.com/puneet2019/pr-auto-changelog/pull/25))
 - **deps**: bump @actions/core from 1.10.1 to 1.11.1 ([#27](https://github.com/puneet2019/pr-auto-changelog/pull/27))
+- upgrade Node.js to 26 LTS (>= 26.15.1) ([#76](https://github.com/puneet2019/pr-auto-changelog/pull/76)) <!-- ac:cf5cd246:76 -->
 
 ### Bug Fixes
 
