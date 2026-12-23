@@ -36,6 +36,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### CI/CD
 
 - move GitHub Actions off deprecated Node runtimes ([#77](https://github.com/puneet2019/pr-auto-changelog/pull/77)) <!-- ac:0932f854:77 -->
+- bump actions/checkout to v7.0.1 ([#78](https://github.com/puneet2019/pr-auto-changelog/pull/78)) <!-- ac:421c6baa:78 -->
 
 ## [1.0.0] - 2024-01-20
 
